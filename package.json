@@ -1,0 +1,52 @@
+{
+  "name": "@mambalabsdev/mcp-npm-pypi-package-adoption",
+  "version": "1.0.0",
+  "description": "MCP server for npm and PyPI Package Adoption. Downloads, trend, versions, and release dates per package. Runs on Apify. Clay-ready output.",
+  "type": "module",
+  "bin": {
+    "mcp-npm-pypi-package-adoption": "./build/index.js"
+  },
+  "files": [
+    "build",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "test": "npm run build && node --test test/*.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "npm",
+    "pypi",
+    "npm downloads",
+    "pypi downloads",
+    "package stats",
+    "package adoption",
+    "open source analytics",
+    "apify",
+    "clay"
+  ],
+  "author": "Mamba Labs <labs@mambamindsetgrowth.com>",
+  "license": "MIT",
+  "homepage": "https://apify.com/mambalabs/npm-pypi-package-adoption",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mambalabsdev/mcp-npm-pypi-package-adoption"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "typescript": "5.9.3"
+  },
+  "mcpName": "com.mambabuilt/mcp-npm-pypi-package-adoption"
+}

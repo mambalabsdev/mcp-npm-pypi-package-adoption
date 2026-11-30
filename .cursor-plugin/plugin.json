@@ -1,0 +1,35 @@
+{
+  "name": "mcp-npm-pypi-package-adoption",
+  "displayName": "npm and PyPI Package Adoption",
+  "version": "1.0.0",
+  "description": "MCP server for npm and PyPI Package Adoption. Downloads, trend, versions, and release dates per package. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com"
+  },
+  "homepage": "https://mambabuilt.com",
+  "repository": "https://github.com/mambalabsdev/mcp-npm-pypi-package-adoption",
+  "license": "MIT",
+  "category": "productivity",
+  "tags": [
+    "npm",
+    "pypi",
+    "npm downloads",
+    "pypi downloads",
+    "package stats",
+    "package adoption",
+    "open source analytics"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "npm",
+    "pypi",
+    "npm downloads",
+    "pypi downloads",
+    "package stats",
+    "package adoption",
+    "open source analytics"
+  ],
+  "mcpServers": ".mcp.json"
+}
