@@ -81,8 +81,8 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 
 | Input | Type | Required | Description |
 |---|---|---|---|
-| `npm_packages` | array | no | npm package names or npmjs.com package URLs, for example express, @angular/core, or https://www.npmjs.com/package/react. One per line or comma separated. In Clay, put the column inside a one item list. |
-| `pypi_packages` | array | no | PyPI package names or pypi.org project URLs, for example requests, django, or https://pypi.org/project/httpx/. One per line or comma separated. |
+| `npm_packages` | array | no | npm package names or npmjs.com package URLs, for example express, @angular/core, or https://www.npmjs.com/package/react. One per line; one line can hold several names separated by commas. In Clay, put the column inside a one item list. |
+| `pypi_packages` | array | no | PyPI package names or pypi.org project URLs, for example requests, django, or https://pypi.org/project/httpx/. One per line; one line can hold several names separated by commas. |
 | `max_charge_usd` | string | no | Optional. The run stops before a charge that would pass this amount. Summary rows are always returned. |
 
 ## Pricing

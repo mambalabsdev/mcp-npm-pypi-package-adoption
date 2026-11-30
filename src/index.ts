@@ -220,8 +220,8 @@ server.registerTool(
       openWorldHint: true,
     },
     inputSchema: {
-      npm_packages: z.array(z.string()).optional().describe("npm package names or npmjs.com package URLs, for example express, @angular/core, or https://www.npmjs.com/package/react. One per line or comma separated. In Clay, put the column inside a one item list."),
-      pypi_packages: z.array(z.string()).optional().describe("PyPI package names or pypi.org project URLs, for example requests, django, or https://pypi.org/project/httpx/. One per line or comma separated."),
+      npm_packages: z.array(z.string()).optional().describe("npm package names or npmjs.com package URLs, for example express, @angular/core, or https://www.npmjs.com/package/react. One per line; one line can hold several names separated by commas. In Clay, put the column inside a one item list."),
+      pypi_packages: z.array(z.string()).optional().describe("PyPI package names or pypi.org project URLs, for example requests, django, or https://pypi.org/project/httpx/. One per line; one line can hold several names separated by commas."),
       max_charge_usd: z.string().optional().describe("Optional. The run stops before a charge that would pass this amount. Summary rows are always returned."),
     },
   },
