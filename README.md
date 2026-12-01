@@ -1,6 +1,6 @@
 # npm and PyPI Package Adoption MCP Server
 
-[![npm version](https://img.shields.io/npm/v/@mambalabsdev/mcp-npm-pypi-package-adoption)](https://www.npmjs.com/package/@mambalabsdev/mcp-npm-pypi-package-adoption) [![license](https://img.shields.io/github/license/mambalabsdev/mcp-npm-pypi-package-adoption)](https://github.com/mambalabsdev/mcp-npm-pypi-package-adoption/blob/main/LICENSE)
+[![MCP Registry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fregistry.modelcontextprotocol.io%2Fv0%2Fservers%3Fsearch%3Dcom.mambabuilt%252Fmcp-npm-pypi-package-adoption%26limit%3D1&query=%24.servers%5B0%5D._meta%5B%22io.modelcontextprotocol.registry%2Fofficial%22%5D.status&label=mcp%20registry&color=blue)](https://registry.modelcontextprotocol.io/v0/servers?search=com.mambabuilt/mcp-npm-pypi-package-adoption&limit=1) [![npm version](https://img.shields.io/npm/v/@mambalabsdev/mcp-npm-pypi-package-adoption)](https://www.npmjs.com/package/@mambalabsdev/mcp-npm-pypi-package-adoption) [![npm downloads](https://img.shields.io/npm/dm/@mambalabsdev/mcp-npm-pypi-package-adoption)](https://www.npmjs.com/package/@mambalabsdev/mcp-npm-pypi-package-adoption) [![license](https://img.shields.io/github/license/mambalabsdev/mcp-npm-pypi-package-adoption)](https://github.com/mambalabsdev/mcp-npm-pypi-package-adoption/blob/main/LICENSE)
 
 An MCP server for the Mamba Labs npm and PyPI Package Adoption actor on Apify. npm and PyPI downloads, trend, versions, and release dates per package.
 
