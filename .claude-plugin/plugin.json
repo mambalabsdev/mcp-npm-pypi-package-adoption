@@ -1,0 +1,49 @@
+{
+  "name": "mamba-npm-pypi-package-adoption",
+  "displayName": "npm and PyPI Package Adoption",
+  "version": "1.0.3",
+  "description": "MCP server for npm and PyPI Package Adoption. Downloads, trend, versions, and release dates per package. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/npm-pypi-package-adoption",
+  "repository": "https://github.com/mambalabsdev/mcp-npm-pypi-package-adoption",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "npm",
+    "pypi",
+    "npm downloads",
+    "pypi downloads",
+    "package stats",
+    "package adoption",
+    "open source analytics"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/npm-pypi-package-adoption",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-npm-pypi-package-adoption/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-npm-pypi-package-adoption": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-npm-pypi-package-adoption@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
