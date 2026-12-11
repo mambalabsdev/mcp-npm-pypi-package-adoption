@@ -83,6 +83,7 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 |---|---|---|---|
 | `npm_packages` | array | no | npm package names or npmjs.com package URLs, for example express, @angular/core, or https://www.npmjs.com/package/react. One per line; one line can hold several names separated by commas. In Clay, put the column inside a one item list. |
 | `pypi_packages` | array | no | PyPI package names or pypi.org project URLs, for example requests, django, or https://pypi.org/project/httpx/. One per line; one line can hold several names separated by commas. |
+| `check_vulnerabilities` | boolean | no | yes checks the latest version of each package against the free OSV.dev vulnerability database and fills osv_vuln_count and osv_vuln_ids. Default no. Same price per package. |
 | `max_charge_usd` | string | no | Optional. The run stops before a charge that would pass this amount. Summary rows are always returned. |
 
 ## Pricing

@@ -222,6 +222,7 @@ server.registerTool(
     inputSchema: {
       npm_packages: z.array(z.string()).optional().describe("npm package names or npmjs.com package URLs, for example express, @angular/core, or https://www.npmjs.com/package/react. One per line; one line can hold several names separated by commas. In Clay, put the column inside a one item list."),
       pypi_packages: z.array(z.string()).optional().describe("PyPI package names or pypi.org project URLs, for example requests, django, or https://pypi.org/project/httpx/. One per line; one line can hold several names separated by commas."),
+      check_vulnerabilities: z.boolean().optional().describe("yes checks the latest version of each package against the free OSV.dev vulnerability database and fills osv_vuln_count and osv_vuln_ids. Default no. Same price per package."),
       max_charge_usd: z.string().optional().describe("Optional. The run stops before a charge that would pass this amount. Summary rows are always returned."),
     },
   },
