@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs npm and PyPI Package Adoption actor on Apify. npm and PyPI downloads, trend, versions, and release dates per package.
 
+![npm and PyPI Package Adoption output sample](docs/screenshots/npm-pypi-package-adoption.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
