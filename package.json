@@ -1,6 +1,6 @@
 {
   "name": "@mambalabsdev/mcp-npm-pypi-package-adoption",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for npm and PyPI Package Adoption. Downloads, trend, versions, and release dates per package. Runs on Apify. Clay-ready output.",
   "type": "module",
   "bin": {
